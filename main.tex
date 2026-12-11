@@ -1,0 +1,234 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.65in,paperheight=10in,left=.89in,right=.89in,top=.82in,bottom=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype,xcolor,fancyhdr}
+\usepackage[colorlinks=true,allcolors={blue!40!black},bookmarks=false]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{accent}{HTML}{17657C}
+\pagestyle{fancy}\fancyhf{}\lhead{\small Frobenius motives and crossing bounds}\rhead{}\rfoot{\small\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\parskip}{3pt}\setlength{\parindent}{1em}
+\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}
+\newcommand{\ds}{\Delta_\sigma}\newcommand{\de}{\Delta_\epsilon}
+\newcommand{\pagepart}[1]{\clearpage\section{#1}}
+\begin{document}
+\thispagestyle{empty}
+{\small\color{accent}\sffamily MATHEMATICAL PHYSICS}\par\vspace{1em}
+{\raggedright\LARGE\bfseries Finite Certificates for Frobenius Nonsplitting in 5PM Scattering and a Scalar Gap in the 3D Bootstrap\par}
+\vspace{.8em}
+\noindent\textbf{Abstract.}
+One prime can rule out a proposed splitting of a scattering motive. One crossing functional can rule out an entire range of scalar gaps. We give explicit witnesses for both exclusions. For the normalized hypergeometric motive of the dissipative fifth-post-Minkowskian (5PM) operator, two irreducible Frobenius quartics cover eleven rational kinematic slices. At each slice one quartic rules out a decomposition with rational quadratic local factors. The equal-mass banana threefold supplies a control: at its level-14 fiber we recover both coefficients of the known split at every good prime through 101.
+
+For an identical Hermitian scalar of dimension $\ds=0.5181489$ in a unitary three-dimensional conformal field theory, a seventh-order functional forces a nonidentity scalar below $46/25=1.84$. The argument assumes a positive radial expansion, the unitary spectral bounds and termwise differentiated crossing. A standalone Lean proof checks the finite exclusion across all spins. Working directly with radial states avoids any pole approximation to a conformal block. The sharper numerical transition at $1.413$--$1.414$ describes a finite grid.
+
+\section*{How can a finite witness settle either question?}
+A rational splitting would factor the Euler polynomial at every good prime, so one irreducible quartic suffices. A scalar gap would give every nonidentity radial state a nonnegative functional value, so the positive identity term could never cancel. Here a finite list of polynomial coefficients certifies the sign on the entire allowed domain. The arithmetic witness finds one exception to a universal statement. The crossing witness proves a sign for every state under the proposed gap. Each argument specifies what must be checked after the numerical search ends.
+
+\pagepart{Counting the banana torus by additive characters}
+The equal-mass banana with $m$ propagators has torus coordinate
+\[
+ s=\Big(\sum_{i=1}^m u_i\Big)\Big(\sum_{i=1}^m u_i^{-1}\Big),\qquad t=1/s.
+\]
+Simultaneous rescaling by a unit leaves $s$ invariant. Direct enumeration fixes one $u_i=1$, leaving $(q-1)^{m-1}$ points over $\F_q$. For $s\ne0$ there is another unique gauge in each orbit, namely $\sum u_i=1$. In this gauge the reciprocal sum must be $s$. Both constraints are additive, even though their product originally defined the fiber.
+
+Fix a nontrivial additive character $\psi$ and put $K(c)=\sum_{v\ne0}\psi(v+c/v)$. Inserting two character delta functions gives the orbit count $N_m(s)$,
+\begin{align}
+ q^2 N_m(s)&=\sum_{a,b\in\F_q}\psi(-a-bs)
+       \left(\sum_{v\ne0}\psi(av+b/v)\right)^m \notag\\
+ &=(q-1)^m-2(-1)^m+\sum_{c\ne0}K(c)^m K(sc).\label{eq:fourier}
+\end{align}
+The origin gives $(q-1)^m$. On either punctured axis the inner sum is $-1$ and the outer phases sum to $-1$. Off the axes put $c=ab$ and rescale $v$ by $a$. Summing the remaining phase over $-a$ supplies the second Kloosterman sum. This factor carries the dependence on the fiber. The zero fiber follows by subtracting the nonzero bins from the total orbit count.
+
+\paragraph{Exact native implementation.} The C counter uses an auxiliary prime $L\equiv1\pmod p$ and a primitive $p$th root in $\F_L$. Character orthogonality still holds there. Taking $L>(q-1)^{m-1}$ lifts the residue to a unique integer count. Products use a double-width integer before reduction. Over $\F_{p^2}$ the character uses the field trace and conjugate arguments share a Kloosterman value. Tabulation and contraction in \eqref{eq:fourier} take $O(q^2)$ field operations and $O(q)$ storage for fixed $m$. At four loops this replaces $O(p^4)$ by $O(p^2)$ over the prime field.
+
+For $p=5,7,11,13$ direct enumeration agrees in every bin for $m=3,4,5$, including $s=0$. The verifier repeats this comparison independently. The first Lean module also checks the character regrouping under its orthogonality and permutation hypotheses and a complete prime-five example. The native executable itself is outside the proof kernel. On the recorded arm64 machine the warm prime-field batch through 101, also including 251, took 8.7\,ms. The odd square-field batch through 101 took 0.54\,s.
+
+\pagepart{The K3 rank test and two failed CM candidates}
+At fourth post-Minkowskian order the scattering K3 operator is a symmetric square of the Legendre operator. In the regular normalization its solution is $ {}_2F_1(\tfrac12,\tfrac12;1;x^2)^2$ \cite{klemm}. The three-loop banana has a separate K3 pencil with generic geometric Picard number 19 \cite{bkv,samart}. The arithmetic question below concerns the resolved banana fibers. An identification with particular rational scattering fibers would also have to specify a parameter map and arithmetic twist.
+
+For this pencil the Shioda--Inose description reduces the rank jump to complex multiplication (CM) on an associated elliptic curve. With $h^2-(10-s)h+9=0$, compute the conjugate elliptic $j$-values and compare their minimal polynomial with a Hilbert class polynomial. For example $j=8000$ at $t=1/8$ has discriminant $-8$. Each match in Table~\ref{tab:k3} leaves a rank-two transcendental lattice in characteristic zero. At $s=4,16$ this statement uses the resolution of the degenerate torus fiber.
+\begin{table}[h]\centering
+\caption{CM tests on the resolved three-loop banana. The discriminant belongs to the elliptic order used in the rank test.}\label{tab:k3}
+\smallskip\begin{tabular}{rrr}
+\toprule
+Banana $t$ & CM discriminant $D$ & Geometric $\rho$ \\
+\midrule
+$-1/32$ & $-48$ & $20$ \\
+$-1/8$ & $-24$ & $20$ \\
+$-1/2$ & $-12$ & $20$ \\
+$1$ & $-15$ & $20$ \\
+$1/4$ & $-3$ & $20$ \\
+$1/8$ & $-8$ & $20$ \\
+$1/16$ & $-12$ & $20$ \\
+$1/64$ & $-60$ & $20$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two candidates admit a short negative test. At $t=-1/4$ the ordinary reductions at 13 and 31 give endomorphism fields $\Q(i)$ and $\Q(\sqrt{-15})$. At $t=1/6$ the reductions at 7 and 41 give $\Q(\sqrt{-6})$ and $\Q(\sqrt{-2})$. An ordinary reduction of a CM curve retains its imaginary quadratic endomorphism algebra. The distinct fields in each pair exclude CM, hence both fibers have geometric rank 19.
+
+The 192 weight-three modular comparisons at the eight CM slices supply a second check. For $s=8$ the matching form is $\eta(\tau)^2\eta(2\tau)\eta(4\tau)\eta(8\tau)^2$. Ordinary reductions constrain the transcendental trace through extension counts and the Weil interval. At supersingular primes the recorded zero tests vanishing of the form coefficient. Additional divisors in reduction prevent reading the characteristic-zero lattice rank directly from that zero.
+
+\pagepart{Two period checks on the three-loop integral}
+The holomorphic period of a surface and the full Feynman integral over a chain solve different differential equations. Their separation matters even at rational kinematics. With the normalization of Bloch, Kerr and Vanhove \cite{bkv}, the full three-loop amplitude at $s=1$ has the Bessel representation
+\begin{equation}
+ I(1)=8\int_0^\infty r I_0(r)K_0(r)^4\,dr.
+\end{equation}
+Near the origin the integrand is integrable as $r\log^4 r$ in magnitude. At infinity the three net decaying exponentials give rapid convergence. An independent evaluation uses the coefficients of the solution of the \emph{inhomogeneous} Picard--Fuchs equation expanded at $s=0$. Write $I(s)=\sum_{n\ge0}c_ns^n$. The initial data carry the boundary contribution,
+\[
+ c_0=7\zeta(3),\qquad 64c_1=4c_0-24 .
+\]
+For $n\ge1$ the higher coefficients obey
+\[
+ 64(n+1)^3c_{n+1}=2(2n+1)(5n^2+5n+2)c_n-n^3c_{n-1}.
+\]
+At $s=1$ the two evaluations give
+\[
+ \boxed{I(1)\simeq 8.570280443374461268149695824247.}
+\]
+The stored runs use 55 working digits and agree beyond the 30 decimal places displayed. This is a numerical cross-check between two representations. It is particularly sensitive to the normalization of the source term, which a check confined to homogeneous periods would miss.
+
+For comparison, the holomorphic period $D(t)=\sum d_nt^n$ has $d_0=1$, $d_1=4$. Each $d_n$ is the sum of squared multinomial coefficients with four parts. Since their unsquared sum is $4^n$, one has $d_n\le16^n$. The recurrence takes the form
+\[
+ n^3 d_n=2(2n-1)(5n^2-5n+2)d_{n-1}-64(n-1)^3d_{n-2}.
+\]
+At $t=1/64$, the tail starting with $n=95$ is at most $(16t)^{95}/(1-16t)$. Integrating $rK_0(r)I_0(r/8)^4$ gives $1.070510779857862142965210921295$ to the displayed precision. Here four growing Bessel factors produce the multinomial squares after termwise integration. Interchanging the roles of $I_0$ and $K_0$ would change the period and invalidate the comparison.
+
+\pagepart{The four-loop banana at the level-14 fiber}
+For the smooth banana threefold, compactification adds boundary terms to the torus count. The full middle-cohomology trace is $q^3-5q^2+5q-19-N_5(s)$. Subtracting four copies of $q(q-5-N_3(s))$ isolates the rank-four period trace $A_q$. The second count, over $\F_{p^2}$, measures the trace of the square of the same Frobenius. Thus $a_p=A_p$, $b_p=(A_p^2-A_{p^2})/2$, and the weight-three factor in our sign convention is
+\begin{equation}
+ P_p(T)=1-a_pT+b_pT^2-p^3a_pT^3+p^6T^4.\label{eq:quartic}
+\end{equation}
+Let $f_p,g_p$ be the coefficients of the weight-four and weight-two level-14 eigenforms at $t=-1/7$. The proposed factors have traces $f_p$ and $p g_p$, each with determinant $p^3$. Multiplication predicts
+\[
+ a_p=f_p+p g_p,\qquad b_p=2p^3+p f_pg_p.
+\]
+Both equalities hold for all 24 good primes through 101. At $p=3$, for instance, the traces are $8,-6$, giving $a_3=2$, $b_3=6$. This independently recovers the finite-prime signature of the known split \cite{candelas}. Agreement on a finite range alone cannot establish an isomorphism of Galois representations.
+\begin{figure}[h]\centering
+\includegraphics[width=.97\linewidth]{figures/traces.pdf}
+\caption{Factorization of the reciprocal quartic over $\Q$ at each good prime. A filled square anywhere in a scattering row rules out rational quadratic splitting on that slice. All tested quartics in the banana control row factor.}\label{fig:traces}
+\end{figure}
+\pagepart{Two local witnesses for eleven scattering slices}
+Klemm, Nega, Sauer and Plefka identify a four-quadric threefold in the dissipative first-self-force sector at 5PM \cite{klemm}. Set $u=x^4$, where $\gamma=(x+x^{-1})/2$, and divide the regular solution by its kinematic prefactor $x$. Their variable $z=u/256$ gives the operator $\theta^4-u(\theta+\tfrac12)^4$, with $\theta=u\,d/du$. We take the finite hypergeometric motive with four upper halves and four lower zero classes \cite{bcm,pari}. At small good primes through 13 the independent affine double-cover count $N$ gives the same trace through $-\chi_p(-1)(N-p^3)$. This fixes the sign convention for the period system. A complex differential equation on its own does not fix an arithmetic twist of a compactification.
+
+The sample contains every reduced $0<x<1$ of denominator at most six. For $u=A/B$ in lowest terms, good primes in the calculation satisfy $p\nmid 2AB(B-A)$. PARI/GP returned 241 full Euler factors through 101 in 18--41\,ms of recorded CPU time per slice. Table~\ref{tab:witness} gives the first irreducible factor on each slice via the two coefficients of \eqref{eq:quartic}.
+\begin{table}[h]\centering
+\caption{One obstruction per rational kinematic slice. Repeated witnesses arise because different rational arguments can reduce to the same finite-field argument.}\label{tab:witness}
+\smallskip\begin{tabular}{rrrrr}
+\toprule
+Kinematic $x$ & Good primes & Witness $p$ & $a_p$ & $b_p$ \\
+\midrule
+$1/6$ & $21$ & $13$ & $12$ & $78$ \\
+$1/5$ & $22$ & $7$ & $-16$ & $238$ \\
+$1/4$ & $22$ & $7$ & $-16$ & $238$ \\
+$1/3$ & $23$ & $7$ & $-16$ & $238$ \\
+$2/5$ & $21$ & $13$ & $12$ & $78$ \\
+$1/2$ & $23$ & $7$ & $-16$ & $238$ \\
+$3/5$ & $22$ & $7$ & $-16$ & $238$ \\
+$2/3$ & $22$ & $7$ & $-16$ & $238$ \\
+$3/4$ & $22$ & $13$ & $12$ & $78$ \\
+$4/5$ & $22$ & $7$ & $-16$ & $238$ \\
+$5/6$ & $21$ & $7$ & $-16$ & $238$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $x=1/2$, $p=7$ gives $1+16T+238T^2+5488T^3+117649T^4$. Modulo 3 it is $\Phi_5(T)$, irreducible since 3 has order four modulo 5. For the $p=13$ witness the monic reduction modulo 5 is $g=T^4-T^3+2T^2+2T-1$. Euclidean division gives $\gcd(g,T^{25}-T)=1$, excluding every linear and quadratic factor. In each case a degree-preserving reduction proves irreducibility over $\Q$. A rational quadratic splitting at all good primes would factor the displayed local polynomial, which is impossible.
+
+\pagepart{The regular 5PM period and its local data}
+The finite-prime obstruction has a different logical reach from a search through a list of forms. The recorded search compared the scattering trace vectors with 99 normalized rational weight-four newforms of trivial character, and with their sums with $p$ times each of 49 rational weight-two newforms. Both levels ranged independently through 64. No candidate matched all good primes on any slice. Irreducibility removes the level cutoff for the specific rational quadratic splitting it contradicts. Coefficient extensions and other kinematic parameters require separate arguments.
+
+\paragraph{Archimedean normalization.} The regular solution with value one at the origin has the positive expansion
+\begin{equation}
+ H(u)=\sum_{n=0}^{\infty}\binom{2n}{n}^{\!4}(u/256)^n,\qquad
+ \frac{h_{n+1}}{h_n}=u\left(\frac{2n+1}{2n+2}\right)^4.
+\end{equation}
+At every sampled $u$ the omitted tail after term $N$ lies between zero and $h_N u/(1-u)$. Both interval endpoints are rational, so rounding can be decided before converting either endpoint to floating point. At $x=1/2$ the sum through $N=36$ and its upper enclosure round to the same value,
+\[
+ \boxed{H(1/16)=1.003985914886475450509167868185\quad
+ \text{(30 decimal places)}.}
+\]
+This value belongs to the regular solution in the normalized gauge. It gives neither a scattering angle nor the full dissipative impulse, both of which require the physical combination of master integrals.
+
+\paragraph{Hodge and monodromy checks.} The Hodge polynomial is $1+X+X^2+X^3$ with zero Tate shift, giving Hodge slopes $(0,1,2,3)$. Prime-specific Newton slopes would require a separate computation. In the $u$ coordinate the exponent multisets are $(0,0,0,0)$ at zero, $(0,1,1,2)$ at one, and $(\tfrac12,\tfrac12,\tfrac12,\tfrac12)$ at infinity. Take Levelt companions $A,B$ of $(X+1)^4,(X-1)^4$. Cyclicity gives one length-four block for each. For $C=A^{-1}B$, the only nonzero entries of $C-I$ are 8 in positions $(1,4)$ and $(3,4)$. Hence $C$ is rank-one unipotent in the sense that $\operatorname{rank}(C-I)=1$ and $(C-I)^2=0$. These local checks concern the hypergeometric coordinate before pulling back by $x^4$. The additional finite banana thresholds at $t=1/9,1/25$ are one reason a shared cohomological weight cannot identify the families.
+
+\pagepart{Crossing at finite resolution}
+The local test needed one exceptional prime. Crossing presents the converse difficulty: even one admissible state with the wrong sign would defeat an exclusion functional. We first locate the transition on a grid, then replace sampling with an exact sign test.
+
+Consider $\langle\sigma\sigma\sigma\sigma\rangle$ for an identical scalar primary in three dimensions. Reflection positivity makes the squared OPE coefficients nonnegative. At fixed derivative order the crossing equations ask whether the negative identity vector lies in the cone generated by the allowed conformal-block vectors. A finite dimension grid replaces this cone by a polyhedral one. Both the cone and its dual functional depend on the derivative cutoff and on how densely the dimensions are sampled \cite{elshowk}.
+
+The calculation includes exchanged spin using a radial Casimir recursion and transverse derivatives about $z=\bar z=1/2$. The refined order-13 scan has 4,093 rays, even spins through 36 and local scalar mesh spacing 0.001. At $\ds=0.5181489$ it places the transition in $[1.413,1.414]$. The higher-precision mixed-correlator result $\de=1.412625(10)$ is a separate benchmark \cite{kos}. It lies just below the bracket. The latter describes grid feasibility, with no uniform enclosure of block or discretization errors.
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{figures/ising.pdf}
+\caption{Left, refined order-13 brackets over external dimension, with their midpoints connected. Right, the finite-grid transition and the two continuous exclusions at the stated external dimension. Only the upper two marks carry all-spin certificates.}\label{fig:ising}
+\end{figure}
+
+Maximizing the stress-tensor weight with an imposed scalar floor of 1.412 selects active scalar rows at 1.413 and 1.414. A spin-two contact sits at the imposed unitarity threshold $\Delta=3$, as expected for the conserved stress tensor. The next scalar contact spreads over 3.86 and 3.88, with larger weight at 3.86. Complementary slackness relates these contacts to near-zeros of the dual functional. Spin four distributes weight over 5, 5.0625 and 5.065. A single zero at 5.02 is unresolved. These data motivate the location of a sharp bound. They supply none of the signs used in the continuous proof.
+
+\pagepart{A cubic functional with a continuous scalar bound}
+On the Euclidean diagonal write $z=(1+x)/2$ and $a=2\ds$. Crossing makes $z^{-a}G(z,z)$ even in $x$. In radial coordinates \cite{radial}, each nonidentity state at level $n$ contributes a positive multiple of $\rho(z)^E$, where
+\[
+ E=\Delta+n,\qquad \rho(z)=\frac{z}{(1+\sqrt{1-z})^2}.
+\]
+The positive multiple includes the angular harmonic evaluated at one. Apply the odd Taylor functional $[x^3]-c[x]$, with $c=(a+1)(a+2)/6+1/240$. After removing the positive constant value of the monomial at $x=0$, its logarithmic derivative is $(y/\sqrt{1-x}-a)/(1+x)$, where $y=\sqrt 2\,E$. Extracting the two coefficients and multiplying by 240 yields
+\[
+ P_a(y)=40y^3-(120a+60)y^2+(80a^2+60a-11)y+a .
+\]
+The identity has $P_a(0)=a$. To bound the other signs, substitute $u=a-1$ and $X=8y-16a-13$. Expansion of $512P_a$ in $(u,X)$ has nonnegative integer coefficients and a positive constant. Hence $P_a(y)\ge0$ whenever $a\ge1$ and $8y\ge16a+13$. This covers arbitrarily high energies.
+
+Using $\sqrt2>140/99$ gives the scalar bound throughout a rational interval,
+\begin{equation}
+ \de<\frac{99}{1120}(32\ds+13),\qquad
+ \frac12\le\ds\le\frac{14}{25}.\label{eq:cubic}
+\end{equation}
+Indeed, if every scalar primary exceeded or equalled the proposed cutoff, so would its descendants. A non-scalar primary has even spin at least two and dimension at least three, already larger than the right-hand side of \eqref{eq:cubic}. Thus all nonidentity terms would have nonnegative functional value. The identity has strictly positive value, whereas differentiated crossing demands zero.
+
+At the exact decimal external dimension specified above this gives
+\[
+ \de<915154911/350000000<2.614729 .
+\]
+Probe 1018 implements this argument in an ordered commutative ring, using the nonnegative root of $r^2=2$. Its theorem takes a finite radial truncation with identity-plus-sum below 1 in the module's integer normalization. Convergence to zero supplies this finite witness. No assumption about the sparsity of a low-lying spectrum enters the sign test.
+
+\pagepart{A seventh-order functional without block poles}
+Keeping both variables restores angular information lost on the diagonal. Set $z=(1+x)/2$, $\bar z=(1+y)/2$. Dividing $G$ by $(z\bar z)^{\ds}$ makes crossing simultaneous reflection of $x,y$. For odd total degree $n=1,3,5,7$ use $[x^ky^{n-k}]$ with $0\le k\le\lfloor n/2\rfloor$. In increasing $(n,k)$ order the exact functional has coefficients
+\[
+ (-46446,-145197,455844,44225,-222754,
+ -112231,0,26206,0,117978).
+\]
+Here $\epsilon$ denotes the lowest nonidentity scalar appearing with nonzero coefficient. The two variables are Taylor coordinates of a single correlator. The mixed derivatives here have a different role from the mixed external correlators in the benchmark of Fig.~\ref{fig:ising}.
+
+A radial state with energy $E$ and angular momentum $j$ has angular dependence $P_j(\cosh v)$, with $v=\tfrac12\log(\rho(z)/\rho(\bar z))$. Its radial factor is $(\rho(z)\rho(\bar z))^{E/2}$. The Taylor coefficients only require the first four terms in the exact Legendre expansion,
+\[
+ P_j(\cosh v)=\sum_{m=0}^3
+ \frac{\prod_{i=0}^{m-1}(J-i(i+1))}{(m!)^2}
+ \left(\frac{\cosh v-1}{2}\right)^m+O(v^8),\quad J=j(j+1).
+\]
+Thus no term omitted here contributes to the functional. Differentiating the radial factor and the crossing prefactor produces a polynomial $F(Y,J)$ with $Y=\sqrt2 E$, at the fixed rational $\ds=5181489/10^7$. All coefficients are rational after removal of a common positive normalization. In particular $F(0,0)>0$. There is no pole approximation to a conformal block in this construction.
+
+Write $U=Y/(7071/5000)$, so $U\ge E$ by squaring the rational denominator. Suppose every scalar primary has dimension at least $c=46/25$. In the identical-scalar antipodal radial expansion only even angular spins occur. At $j=0$ we then have $U\ge c$. At $j\ge2$ we have $U\ge j+1$, since $j\le\ell+n$ and a spinning primary satisfies $\Delta\ge\ell+1$. For a scalar primary the assumed gap also gives $\Delta+n\ge1+j$. These inequalities cover descendants of both types.
+
+For $j=0$ put $t=c/U$. For $j\ge2$ put $t=(j+1)/U$ and $w=3/(j+1)$. Both coordinates lie in $(0,1]$. Extending the polynomial sign test to the closed interval or square now includes the limits of large energy and large spin. No extrapolation from the maximum spin in the numerical scan is necessary.
+
+\pagepart{The all-spin certificate and its analytic inputs}
+In the scalar chart multiply $F$ by $t^7$. In the spinning chart multiply by $(tw)^7$ and use
+\[
+ U=\frac{3}{tw},\qquad J=\frac{3(3-w)}{w^2}.
+\]
+The resulting polynomials have degree at most seven in each compact coordinate. Bisect each coordinate and transform the restricted polynomial to the Bernstein basis. For example each scalar half uses $t=(i+v)/2$ for $i=0,1$. A polynomial written as $\sum_k d_k v^k(1-v)^{7-k}$ has nonnegative value on the whole interval if each $d_k\ge0$. Tensor products supply the same implication on a square. The two intervals and four squares give $2\cdot8+4\cdot8^2=272$ strictly positive integer entries after clearing positive denominators. Lean checks the basis-change identities as well as the signs.
+
+\paragraph{Exclusion.} Assume a unitary three-dimensional CFT, an identical Hermitian external scalar with $\ds=0.5181489$, the positive radial OPE expansion with its even-spin selection rule, and termwise convergence of crossing derivatives through order seven near the symmetric point. Then its $\sigma\times\sigma$ OPE contains a nonidentity scalar primary with
+\[
+                         \boxed{\de<46/25=1.84.}
+\]
+To see exactly where convergence enters, denote the positive identity response by $I$ and a partial nonidentity sum by $S_N$. Crossing gives $I+S_N\to0$, so some finite truncation satisfies $I+S_N<I$. If all scalar dimensions were at least $46/25$, the polynomial argument would give $S_N\ge0$ term by term on this same truncation, a contradiction. This proves the strict inequality including exclusion of equality.
+
+\paragraph{Formal boundary.} The theorem \texttt{scalarGap} in the seventh-order module proves this finite implication over an ordered commutative ring. Its hypotheses include the spectral inequalities, positive compactifying coordinates satisfying the chart identities, and the finite crossing inequality. Exact symbolic differentiation connects the physical Taylor functional to the integer polynomial supplied to Lean. The construction of the real CFT, its radial expansion and analytic convergence are external inputs. Both standalone modules import only \texttt{Init} and undergo a fresh kernel replay with Lean 4.36.0.
+
+The local quartic obstruction and the all-spin sign test each have a finite witness whose consequences extend beyond the search. The former excludes a rational splitting at every tested fiber regardless of modular level. The latter excludes every unitary spectrum satisfying the stated inputs and scalar gap regardless of spin cutoff. Reehorst also certifies bootstrap exclusions using Bernstein positivity, spin compactification and bounds on block truncation errors~\cite{reehorst}. Our certificate acts directly on each radial state of one correlator at a fixed external dimension. This sacrifices constraints linking states within a block, but makes the seventh-order sign calculation exact with a short list of rational coefficients. Its value is a replayable conditional implication. The numerical kink remains outside the reach of this functional.
+
+\clearpage
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

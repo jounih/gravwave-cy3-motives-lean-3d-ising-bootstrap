@@ -1,0 +1,3103 @@
+{
+  "pari_parameters": [
+    4,
+    3,
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    0,
+    256
+  ],
+  "hodge_slopes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "levels": [
+    1,
+    64
+  ],
+  "candidate_space": "normalized rational newforms, trivial character",
+  "weight4_forms": 99,
+  "weight2_forms": 49,
+  "slices": {
+    "1/6": {
+      "argument": "1/1296",
+      "gamma": "37/12",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        7,
+        37
+      ],
+      "full_euler_cpu_ms": 41,
+      "rows": [
+        {
+          "p": 11,
+          "trace": -8,
+          "euler": [
+            1,
+            8,
+            1078,
+            10648,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1323
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 104,
+          "euler": [
+            1,
+            -104,
+            6118,
+            -713336,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": 208,
+          "euler": [
+            1,
+            -208,
+            34638,
+            -2530736,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": 172,
+          "euler": [
+            1,
+            -172,
+            35438,
+            -4194908,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": 96,
+          "euler": [
+            1,
+            -96,
+            43710,
+            -2859936,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 41,
+          "trace": -76,
+          "euler": [
+            1,
+            76,
+            106518,
+            5237996,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": -424,
+          "euler": [
+            1,
+            424,
+            136310,
+            33710968,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 160,
+          "euler": [
+            1,
+            -160,
+            195614,
+            -16611680,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": -516,
+          "euler": [
+            1,
+            516,
+            181790,
+            76820532,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": 312,
+          "euler": [
+            1,
+            -312,
+            100182,
+            -64078248,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": 492,
+          "euler": [
+            1,
+            -492,
+            254126,
+            -111674652,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 1064,
+          "euler": [
+            1,
+            -1064,
+            780550,
+            -320011832,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": 144,
+          "euler": [
+            1,
+            -144,
+            -252050,
+            -51539184,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -588,
+          "euler": [
+            1,
+            588,
+            712918,
+            228741996,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 448,
+          "euler": [
+            1,
+            -448,
+            399582,
+            -220881472,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": -1144,
+          "euler": [
+            1,
+            1144,
+            1078502,
+            654124328,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -44,
+          "euler": [
+            1,
+            44,
+            419190,
+            31018636,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 452,
+          "euler": [
+            1,
+            -452,
+            1577414,
+            -412528196,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": 796,
+          "euler": [
+            1,
+            -796,
+            1968894,
+            -820119596,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "1/5": {
+      "argument": "1/625",
+      "gamma": "13/5",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        13
+      ],
+      "full_euler_cpu_ms": 20,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": -8,
+          "euler": [
+            1,
+            8,
+            1078,
+            10648,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1323
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            8550,
+            -54872,
+            47045881
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 23,
+          "trace": -80,
+          "euler": [
+            1,
+            80,
+            5198,
+            973360,
+            148035889
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 29,
+          "trace": 172,
+          "euler": [
+            1,
+            -172,
+            35438,
+            -4194908,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": 96,
+          "euler": [
+            1,
+            -96,
+            43710,
+            -2859936,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": 92,
+          "euler": [
+            1,
+            -92,
+            72446,
+            -4660076,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": 52,
+          "euler": [
+            1,
+            -52,
+            -50922,
+            -3583892,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": -168,
+          "euler": [
+            1,
+            168,
+            92278,
+            13357176,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": -448,
+          "euler": [
+            1,
+            448,
+            195614,
+            46512704,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": -516,
+          "euler": [
+            1,
+            516,
+            181790,
+            76820532,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -40,
+          "euler": [
+            1,
+            40,
+            153046,
+            8215160,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": 492,
+          "euler": [
+            1,
+            -492,
+            254126,
+            -111674652,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": -216,
+          "euler": [
+            1,
+            216,
+            -317178,
+            64964808,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -272,
+          "euler": [
+            1,
+            272,
+            165998,
+            97351792,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": 500,
+          "euler": [
+            1,
+            -500,
+            385878,
+            -194508500,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": -352,
+          "euler": [
+            1,
+            352,
+            318686,
+            173549728,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            738534,
+            -4574296,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -812,
+          "euler": [
+            1,
+            812,
+            1467254,
+            572434828,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": -2172,
+          "euler": [
+            1,
+            2172,
+            2756934,
+            1982325756,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -36,
+          "euler": [
+            1,
+            36,
+            1051006,
+            37090836,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "1/4": {
+      "argument": "1/256",
+      "gamma": "17/8",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        17
+      ],
+      "full_euler_cpu_ms": 22,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": 24,
+          "euler": [
+            1,
+            -24,
+            -330,
+            -31944,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1355
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 19,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            8550,
+            -54872,
+            47045881
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 23,
+          "trace": 208,
+          "euler": [
+            1,
+            -208,
+            34638,
+            -2530736,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": -340,
+          "euler": [
+            1,
+            340,
+            65134,
+            8292260,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": -32,
+          "euler": [
+            1,
+            32,
+            -3906,
+            953312,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -164,
+          "euler": [
+            1,
+            164,
+            15614,
+            8307092,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": 52,
+          "euler": [
+            1,
+            -52,
+            -50922,
+            -3583892,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": -72,
+          "euler": [
+            1,
+            72,
+            119798,
+            5724504,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": -224,
+          "euler": [
+            1,
+            224,
+            3102,
+            23256352,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 188,
+          "euler": [
+            1,
+            -188,
+            134302,
+            -27988876,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -232,
+          "euler": [
+            1,
+            232,
+            228566,
+            47647928,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": -20,
+          "euler": [
+            1,
+            20,
+            316590,
+            4539620,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 40,
+          "euler": [
+            1,
+            -40,
+            94470,
+            -12030520,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": 752,
+          "euler": [
+            1,
+            -752,
+            456814,
+            -269149072,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -396,
+          "euler": [
+            1,
+            396,
+            554070,
+            154050732,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 640,
+          "euler": [
+            1,
+            -640,
+            763614,
+            -315544960,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 200,
+          "euler": [
+            1,
+            -200,
+            -217626,
+            -114357400,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -364,
+          "euler": [
+            1,
+            364,
+            -47882,
+            256608716,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": -380,
+          "euler": [
+            1,
+            380,
+            25414,
+            346815740,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -228,
+          "euler": [
+            1,
+            228,
+            -513282,
+            234908628,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "1/3": {
+      "argument": "1/81",
+      "gamma": "5/3",
+      "bad_through_101": [
+        2,
+        3,
+        5
+      ],
+      "full_euler_cpu_ms": 19,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": 24,
+          "euler": [
+            1,
+            -24,
+            -330,
+            -31944,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1355
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 104,
+          "euler": [
+            1,
+            -104,
+            6118,
+            -713336,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": -176,
+          "euler": [
+            1,
+            176,
+            22862,
+            2141392,
+            148035889
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 29,
+          "trace": -340,
+          "euler": [
+            1,
+            340,
+            65134,
+            8292260,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": 320,
+          "euler": [
+            1,
+            -320,
+            59582,
+            -9533120,
+            887503681
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 37,
+          "trace": -100,
+          "euler": [
+            1,
+            100,
+            -45954,
+            5065300,
+            2565726409
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 41,
+          "trace": -140,
+          "euler": [
+            1,
+            140,
+            38294,
+            9648940,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": -200,
+          "euler": [
+            1,
+            200,
+            31734,
+            15901400,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 640,
+          "euler": [
+            1,
+            -640,
+            267806,
+            -66446720,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 60,
+          "euler": [
+            1,
+            -60,
+            -123490,
+            -8932620,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -72,
+          "euler": [
+            1,
+            72,
+            130390,
+            14787288,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": 492,
+          "euler": [
+            1,
+            -492,
+            254126,
+            -111674652,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 104,
+          "euler": [
+            1,
+            -104,
+            77318,
+            -31279352,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": 528,
+          "euler": [
+            1,
+            -528,
+            402286,
+            -188977008,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": 436,
+          "euler": [
+            1,
+            -436,
+            264406,
+            -169611412,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": -800,
+          "euler": [
+            1,
+            800,
+            804062,
+            394431200,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 72,
+          "euler": [
+            1,
+            -72,
+            -642586,
+            -41168664,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": 1428,
+          "euler": [
+            1,
+            -1428,
+            1364726,
+            -1006695732,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 964,
+          "euler": [
+            1,
+            -964,
+            87494,
+            -879816772,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -548,
+          "euler": [
+            1,
+            548,
+            740734,
+            564604948,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "2/5": {
+      "argument": "16/625",
+      "gamma": "29/20",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        7,
+        29
+      ],
+      "full_euler_cpu_ms": 20,
+      "rows": [
+        {
+          "p": 11,
+          "trace": 24,
+          "euler": [
+            1,
+            -24,
+            -330,
+            -31944,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1355
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": -24,
+          "euler": [
+            1,
+            24,
+            -3610,
+            164616,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": -80,
+          "euler": [
+            1,
+            80,
+            5198,
+            973360,
+            148035889
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": -96,
+          "euler": [
+            1,
+            96,
+            -3906,
+            2859936,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": 92,
+          "euler": [
+            1,
+            -92,
+            72446,
+            -4660076,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": 372,
+          "euler": [
+            1,
+            -372,
+            164246,
+            -25638612,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": 152,
+          "euler": [
+            1,
+            -152,
+            -6794,
+            -12085064,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 64,
+          "euler": [
+            1,
+            -64,
+            -93154,
+            -6644672,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 508,
+          "euler": [
+            1,
+            -508,
+            181790,
+            -75629516,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": 88,
+          "euler": [
+            1,
+            -88,
+            153046,
+            -18073352,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": 492,
+          "euler": [
+            1,
+            -492,
+            254126,
+            -111674652,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 936,
+          "euler": [
+            1,
+            -936,
+            574726,
+            -281514168,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -176,
+          "euler": [
+            1,
+            176,
+            365934,
+            62992336,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": 884,
+          "euler": [
+            1,
+            -884,
+            965206,
+            -343891028,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 768,
+          "euler": [
+            1,
+            -768,
+            480478,
+            -378653952,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": -1080,
+          "euler": [
+            1,
+            1080,
+            972262,
+            617529960,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -364,
+          "euler": [
+            1,
+            364,
+            -47882,
+            256608716,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 1412,
+          "euler": [
+            1,
+            -1412,
+            1664326,
+            -1288694276,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -228,
+          "euler": [
+            1,
+            228,
+            -513282,
+            234908628,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "1/2": {
+      "argument": "1/16",
+      "gamma": "5/4",
+      "bad_through_101": [
+        2,
+        3,
+        5
+      ],
+      "full_euler_cpu_ms": 20,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": -8,
+          "euler": [
+            1,
+            8,
+            1078,
+            10648,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1323
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": 36,
+          "euler": [
+            1,
+            -36,
+            -3162,
+            -176868,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": -120,
+          "euler": [
+            1,
+            120,
+            8550,
+            823080,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": 80,
+          "euler": [
+            1,
+            -80,
+            -690,
+            -973360,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": 172,
+          "euler": [
+            1,
+            -172,
+            35438,
+            -4194908,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": 64,
+          "euler": [
+            1,
+            -64,
+            -3906,
+            -1906624,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -100,
+          "euler": [
+            1,
+            100,
+            -45954,
+            5065300,
+            2565726409
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 41,
+          "trace": 372,
+          "euler": [
+            1,
+            -372,
+            164246,
+            -25638612,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": 600,
+          "euler": [
+            1,
+            -600,
+            224374,
+            -47704200,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": -320,
+          "euler": [
+            1,
+            320,
+            27166,
+            33223360,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": -196,
+          "euler": [
+            1,
+            196,
+            229278,
+            29179892,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -104,
+          "euler": [
+            1,
+            104,
+            168150,
+            21359416,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": -916,
+          "euler": [
+            1,
+            916,
+            550830,
+            207914596,
+            51520374361
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 67,
+          "trace": 200,
+          "euler": [
+            1,
+            -200,
+            446086,
+            -60152600,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -304,
+          "euler": [
+            1,
+            304,
+            75118,
+            108804944,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -844,
+          "euler": [
+            1,
+            844,
+            526038,
+            328330348,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": -1056,
+          "euler": [
+            1,
+            1056,
+            642270,
+            520649184,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 680,
+          "euler": [
+            1,
+            -680,
+            281702,
+            -388815160,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -620,
+          "euler": [
+            1,
+            620,
+            817910,
+            437080780,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 452,
+          "euler": [
+            1,
+            -452,
+            -11834,
+            -412528196,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -36,
+          "euler": [
+            1,
+            36,
+            1051006,
+            37090836,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "3/5": {
+      "argument": "81/625",
+      "gamma": "17/15",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        17
+      ],
+      "full_euler_cpu_ms": 19,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": -8,
+          "euler": [
+            1,
+            8,
+            1078,
+            10648,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1323
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 19,
+          "trace": -24,
+          "euler": [
+            1,
+            24,
+            -3610,
+            164616,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": 208,
+          "euler": [
+            1,
+            -208,
+            34638,
+            -2530736,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": 44,
+          "euler": [
+            1,
+            -44,
+            -16530,
+            -1073116,
+            594823321
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 31,
+          "trace": -96,
+          "euler": [
+            1,
+            96,
+            -3906,
+            2859936,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -36,
+          "euler": [
+            1,
+            36,
+            44030,
+            1823508,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": 180,
+          "euler": [
+            1,
+            -180,
+            43542,
+            -12405780,
+            4750104241
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 43,
+          "trace": -40,
+          "euler": [
+            1,
+            40,
+            70262,
+            3180280,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 32,
+          "euler": [
+            1,
+            -32,
+            3102,
+            -3322336,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 60,
+          "euler": [
+            1,
+            -60,
+            -123490,
+            -8932620,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -456,
+          "euler": [
+            1,
+            456,
+            160598,
+            93652824,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": -916,
+          "euler": [
+            1,
+            916,
+            550830,
+            207914596,
+            51520374361
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 67,
+          "trace": 264,
+          "euler": [
+            1,
+            -264,
+            326022,
+            -79401432,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -1040,
+          "euler": [
+            1,
+            1040,
+            820334,
+            372227440,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -268,
+          "euler": [
+            1,
+            268,
+            -174762,
+            104256556,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 64,
+          "euler": [
+            1,
+            -64,
+            359134,
+            -31554496,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": -2008,
+          "euler": [
+            1,
+            2008,
+            2024038,
+            1148148296,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": 148,
+          "euler": [
+            1,
+            -148,
+            225526,
+            -104335412,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 516,
+          "euler": [
+            1,
+            -516,
+            695878,
+            -470939268,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": 796,
+          "euler": [
+            1,
+            -796,
+            1968894,
+            -820119596,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "2/3": {
+      "argument": "16/81",
+      "gamma": "13/12",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        13
+      ],
+      "full_euler_cpu_ms": 19,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": 24,
+          "euler": [
+            1,
+            -24,
+            -330,
+            -31944,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1355
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": -24,
+          "euler": [
+            1,
+            24,
+            -3610,
+            164616,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            16974,
+            194672,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": 44,
+          "euler": [
+            1,
+            -44,
+            -16530,
+            -1073116,
+            594823321
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 31,
+          "trace": -224,
+          "euler": [
+            1,
+            224,
+            43710,
+            6673184,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -164,
+          "euler": [
+            1,
+            164,
+            15614,
+            8307092,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": -76,
+          "euler": [
+            1,
+            76,
+            106518,
+            5237996,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": 56,
+          "euler": [
+            1,
+            -56,
+            31734,
+            -4452392,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 256,
+          "euler": [
+            1,
+            -256,
+            147486,
+            -26578688,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": -260,
+          "euler": [
+            1,
+            260,
+            -62434,
+            38708020,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": -648,
+          "euler": [
+            1,
+            648,
+            387158,
+            133085592,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": 364,
+          "euler": [
+            1,
+            -364,
+            19886,
+            -82621084,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 520,
+          "euler": [
+            1,
+            -520,
+            120198,
+            -156396760,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            93294,
+            5726576,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -396,
+          "euler": [
+            1,
+            396,
+            554070,
+            154050732,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": -480,
+          "euler": [
+            1,
+            480,
+            642270,
+            236658720,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 232,
+          "euler": [
+            1,
+            -232,
+            812902,
+            -132654584,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": 84,
+          "euler": [
+            1,
+            -84,
+            1079926,
+            -59217396,
+            496981290961
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 97,
+          "trace": -252,
+          "euler": [
+            1,
+            252,
+            1242182,
+            229993596,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -676,
+          "euler": [
+            1,
+            676,
+            456318,
+            696483476,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "3/4": {
+      "argument": "81/256",
+      "gamma": "25/24",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "full_euler_cpu_ms": 19,
+      "rows": [
+        {
+          "p": 11,
+          "trace": -8,
+          "euler": [
+            1,
+            8,
+            1078,
+            10648,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1323
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            8550,
+            -54872,
+            47045881
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 23,
+          "trace": -80,
+          "euler": [
+            1,
+            80,
+            5198,
+            973360,
+            148035889
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 29,
+          "trace": 44,
+          "euler": [
+            1,
+            -44,
+            -16530,
+            -1073116,
+            594823321
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 31,
+          "trace": -64,
+          "euler": [
+            1,
+            64,
+            27838,
+            1906624,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -36,
+          "euler": [
+            1,
+            36,
+            44030,
+            1823508,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": 180,
+          "euler": [
+            1,
+            -180,
+            43542,
+            -12405780,
+            4750104241
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 43,
+          "trace": -200,
+          "euler": [
+            1,
+            200,
+            119798,
+            15901400,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": 160,
+          "euler": [
+            1,
+            -160,
+            3102,
+            -16611680,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 188,
+          "euler": [
+            1,
+            -188,
+            134302,
+            -27988876,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": 344,
+          "euler": [
+            1,
+            -344,
+            394710,
+            -70650376,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 61,
+          "trace": -84,
+          "euler": [
+            1,
+            84,
+            324398,
+            19066404,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": 104,
+          "euler": [
+            1,
+            -104,
+            -59898,
+            -31279352,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": 80,
+          "euler": [
+            1,
+            -80,
+            220526,
+            -28632880,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -844,
+          "euler": [
+            1,
+            844,
+            526038,
+            328330348,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 416,
+          "euler": [
+            1,
+            -416,
+            -85794,
+            -205104224,
+            243087455521
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 83,
+          "trace": -184,
+          "euler": [
+            1,
+            184,
+            377318,
+            105208808,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -172,
+          "euler": [
+            1,
+            172,
+            -970634,
+            121254668,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 964,
+          "euler": [
+            1,
+            -964,
+            87494,
+            -879816772,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": -1572,
+          "euler": [
+            1,
+            1572,
+            2602366,
+            1619633172,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "4/5": {
+      "argument": "256/625",
+      "gamma": "41/40",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        41
+      ],
+      "full_euler_cpu_ms": 19,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 11,
+          "trace": 24,
+          "euler": [
+            1,
+            -24,
+            -330,
+            -31944,
+            1771561
+          ],
+          "irreducible_over_Q": false,
+          "affine_double_cover_points": 1355
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": -92,
+          "euler": [
+            1,
+            92,
+            9894,
+            451996,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 104,
+          "euler": [
+            1,
+            -104,
+            6118,
+            -713336,
+            47045881
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 23,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            16974,
+            194672,
+            148035889
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 29,
+          "trace": 172,
+          "euler": [
+            1,
+            -172,
+            35438,
+            -4194908,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": -64,
+          "euler": [
+            1,
+            64,
+            27838,
+            1906624,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": -36,
+          "euler": [
+            1,
+            36,
+            44030,
+            1823508,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 43,
+          "trace": 248,
+          "euler": [
+            1,
+            -248,
+            64758,
+            -19717736,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": -256,
+          "euler": [
+            1,
+            256,
+            147486,
+            26578688,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": 508,
+          "euler": [
+            1,
+            -508,
+            181790,
+            -75629516,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": 792,
+          "euler": [
+            1,
+            -792,
+            470230,
+            -162660168,
+            42180533641
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 61,
+          "trace": 364,
+          "euler": [
+            1,
+            -364,
+            19886,
+            -82621084,
+            51520374361
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": -568,
+          "euler": [
+            1,
+            568,
+            377478,
+            170833384,
+            90458382169
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 71,
+          "trace": 752,
+          "euler": [
+            1,
+            -752,
+            311406,
+            -269149072,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": 180,
+          "euler": [
+            1,
+            -180,
+            -520490,
+            -70023060,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": 1152,
+          "euler": [
+            1,
+            -1152,
+            1248990,
+            -567980928,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            -451354,
+            -4574296,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -620,
+          "euler": [
+            1,
+            620,
+            817910,
+            437080780,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": 516,
+          "euler": [
+            1,
+            -516,
+            298566,
+            -470939268,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": 220,
+          "euler": [
+            1,
+            -220,
+            1206142,
+            -226666220,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    },
+    "5/6": {
+      "argument": "625/1296",
+      "gamma": "61/60",
+      "bad_through_101": [
+        2,
+        3,
+        5,
+        11,
+        61
+      ],
+      "full_euler_cpu_ms": 18,
+      "rows": [
+        {
+          "p": 7,
+          "trace": -16,
+          "euler": [
+            1,
+            16,
+            238,
+            5488,
+            117649
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 327
+        },
+        {
+          "p": 13,
+          "trace": 12,
+          "euler": [
+            1,
+            -12,
+            78,
+            -26364,
+            4826809
+          ],
+          "irreducible_over_Q": true,
+          "affine_double_cover_points": 2185
+        },
+        {
+          "p": 17,
+          "trace": 36,
+          "euler": [
+            1,
+            -36,
+            -3162,
+            -176868,
+            24137569
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 19,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            8550,
+            -54872,
+            47045881
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 23,
+          "trace": -176,
+          "euler": [
+            1,
+            176,
+            22862,
+            2141392,
+            148035889
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 29,
+          "trace": -340,
+          "euler": [
+            1,
+            340,
+            65134,
+            8292260,
+            594823321
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 31,
+          "trace": 96,
+          "euler": [
+            1,
+            -96,
+            43710,
+            -2859936,
+            887503681
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 37,
+          "trace": 92,
+          "euler": [
+            1,
+            -92,
+            72446,
+            -4660076,
+            2565726409
+          ],
+          "irreducible_over_Q": false
+        },
+        {
+          "p": 41,
+          "trace": -76,
+          "euler": [
+            1,
+            76,
+            106518,
+            5237996,
+            4750104241
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 43,
+          "trace": -40,
+          "euler": [
+            1,
+            40,
+            70262,
+            3180280,
+            6321363049
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 47,
+          "trace": -352,
+          "euler": [
+            1,
+            352,
+            195614,
+            36545696,
+            10779215329
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 53,
+          "trace": -260,
+          "euler": [
+            1,
+            260,
+            -62434,
+            38708020,
+            22164361129
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 59,
+          "trace": 56,
+          "euler": [
+            1,
+            -56,
+            -81066,
+            -11501224,
+            42180533641
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 67,
+          "trace": -248,
+          "euler": [
+            1,
+            248,
+            -222842,
+            74589224,
+            90458382169
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 71,
+          "trace": -656,
+          "euler": [
+            1,
+            656,
+            638574,
+            234789616,
+            128100283921
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 73,
+          "trace": -268,
+          "euler": [
+            1,
+            268,
+            -174762,
+            104256556,
+            151334226289
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 79,
+          "trace": -320,
+          "euler": [
+            1,
+            320,
+            156894,
+            157772480,
+            243087455521
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 83,
+          "trace": 8,
+          "euler": [
+            1,
+            -8,
+            228582,
+            -4574296,
+            326940373369
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 89,
+          "trace": -172,
+          "euler": [
+            1,
+            172,
+            -970634,
+            121254668,
+            496981290961
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 97,
+          "trace": -316,
+          "euler": [
+            1,
+            316,
+            435142,
+            288404668,
+            832972004929
+          ],
+          "irreducible_over_Q": true
+        },
+        {
+          "p": 101,
+          "trace": 476,
+          "euler": [
+            1,
+            -476,
+            -293506,
+            -490423276,
+            1061520150601
+          ],
+          "irreducible_over_Q": true
+        }
+      ],
+      "matches": []
+    }
+  }
+}
